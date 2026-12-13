@@ -1,7 +1,7 @@
 {
-    // 이 폴더를 열면: 지침(/* ▶ ... */) = 노란 굵은 글씨, 답안 코드 = 파란 글씨, 메모(// ...) = 회색
-    "workbench.colorTheme": "Default Dark Modern",
-    "workbench.colorCustomizations": { "editor.foreground": "#4FC1FF" },
+    // 이 폴더를 열면 밝은 화면: 지침(/* ▶ ... */) = 진한 주황 굵은 글씨, 답안 코드 = 파란 글씨, 메모(// ...) = 회색
+    "workbench.colorTheme": "Default Light Modern",
+    "workbench.colorCustomizations": { "editor.foreground": "#0B57D0" },
     "editor.semanticHighlighting.enabled": false,
     "C_Cpp.enhancedColorization": "disabled",
     "editor.bracketPairColorization.enabled": false,
@@ -27,15 +27,15 @@
                     "entity.name.scope-resolution", "entity.other.attribute", "entity.other.inherited-class",
                     "meta.type.cast.expr", "meta.type.new.expr", "entity.name.label"
                 ],
-                "settings": { "foreground": "#4FC1FF", "fontStyle": "" }
+                "settings": { "foreground": "#0B57D0", "fontStyle": "" }
             },
             {
                 "scope": ["comment.block", "comment.block punctuation.definition.comment"],
-                "settings": { "foreground": "#FFD966", "fontStyle": "bold" }
+                "settings": { "foreground": "#C2410C", "fontStyle": "bold" }
             },
             {
                 "scope": ["comment.line", "comment.line punctuation.definition.comment"],
-                "settings": { "foreground": "#8B949E", "fontStyle": "italic" }
+                "settings": { "foreground": "#6B7280", "fontStyle": "italic" }
             }
         ]
     },
