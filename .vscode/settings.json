@@ -1,12 +1,32 @@
 {
     // 이 폴더를 열면: 지침(/* ▶ ... */) = 노란 굵은 글씨, 답안 코드 = 파란 글씨, 메모(// ...) = 회색
     "workbench.colorTheme": "Default Dark Modern",
+    "workbench.colorCustomizations": { "editor.foreground": "#4FC1FF" },
     "editor.semanticHighlighting.enabled": false,
     "C_Cpp.enhancedColorization": "disabled",
+    "editor.bracketPairColorization.enabled": false,
+    "editor.guides.bracketPairs": false,
     "editor.tokenColorCustomizations": {
         "textMateRules": [
             {
-                "scope": ["source", "keyword", "storage", "entity", "variable", "support", "constant", "string", "punctuation", "meta"],
+                // 테마가 쓰는 이름표를 똑같이 적어서 테마 색을 전부 파랑으로 덮어씀
+                "scope": [
+                    "source", "meta.embedded", "punctuation", "invalid",
+                    "constant.language", "constant.numeric", "constant.character.escape", "constant.other.placeholder",
+                    "meta.preprocessor", "meta.preprocessor.string", "meta.preprocessor.numeric", "entity.name.function.preprocessor",
+                    "storage", "storage.type", "storage.modifier", "keyword.operator.noexcept",
+                    "string", "string.tag", "string.value", "punctuation.section.embedded", "meta.template.expression",
+                    "keyword", "keyword.control", "keyword.operator", "keyword.operator.new", "source.cpp keyword.operator.new",
+                    "keyword.operator.delete", "keyword.operator.expression", "keyword.operator.cast", "keyword.operator.sizeof",
+                    "keyword.operator.alignof", "keyword.operator.typeid", "keyword.operator.alignas", "keyword.operator.wordlike",
+                    "keyword.other.unit", "keyword.other.using", "keyword.other.directive.using", "keyword.other.operator",
+                    "variable", "variable.language", "variable.other.constant", "variable.other.enummember",
+                    "meta.definition.variable.name", "support.variable", "entity.name.variable", "meta.object-literal.key",
+                    "entity.name.function", "support.function", "entity.name.operator", "entity.name.operator.custom-literal",
+                    "support.class", "support.type", "entity.name.type", "entity.name.namespace", "entity.name.class",
+                    "entity.name.scope-resolution", "entity.other.attribute", "entity.other.inherited-class",
+                    "meta.type.cast.expr", "meta.type.new.expr", "entity.name.label"
+                ],
                 "settings": { "foreground": "#4FC1FF", "fontStyle": "" }
             },
             {
