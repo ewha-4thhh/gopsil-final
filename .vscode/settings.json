@@ -1,0 +1,23 @@
+{
+    // 이 폴더를 열면: 지침(/* ▶ ... */) = 노란 굵은 글씨, 답안 코드 = 파란 글씨, 메모(// ...) = 회색
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.semanticHighlighting.enabled": false,
+    "C_Cpp.enhancedColorization": "disabled",
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": ["source", "keyword", "storage", "entity", "variable", "support", "constant", "string", "punctuation", "meta"],
+                "settings": { "foreground": "#4FC1FF", "fontStyle": "" }
+            },
+            {
+                "scope": ["comment.block", "comment.block punctuation.definition.comment"],
+                "settings": { "foreground": "#FFD966", "fontStyle": "bold" }
+            },
+            {
+                "scope": ["comment.line", "comment.line punctuation.definition.comment"],
+                "settings": { "foreground": "#8B949E", "fontStyle": "italic" }
+            }
+        ]
+    },
+    "files.associations": { "*.h": "cpp" }
+}
