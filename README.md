@@ -23,3 +23,20 @@ g++ -std=c++17 main.cpp -o main && ./main
 - 실습 9의 bookPtr, 실습 10의 bookDynamicArray(생성자·소멸자·복사·이동)는 교수님이 시험 범위 밖이라고 하셔서 빼고, 스마트포인터와 vector 부분만 book으로 바꿔 넣었어요.
 - 실행할 때마다 `eBookio.txt` 끝에 한 줄씩 붙어요. 처음처럼 하려면 내용을 `title3 3 30000 50` 한 줄로 되돌리세요.
 - 네임스페이스는 `leedahae2449069`예요.
+
+## 실전 연습 (중간고사 형식)
+
+| 폴더 | 내용 |
+|---|---|
+| `mock1_book/` | 실전 1: book.h 고치기 → bookException, audioBook 새로 짜기 → main |
+| `mock2_ticket/` | 실전 2: 이름이 다른 버전 (ticket, vipTicket) + 파일 읽기, stringstream |
+
+- 폴더마다 `문제.md`에 지침이 다 있어요. 시험지처럼 이것부터 읽어요.
+- 고칠 파일(`book.h`, `ticket.h`)은 맨 위에 지침 목록이 있고, 그 아래 코드를 직접 고쳐요.
+- 새로 짤 파일은 지침 줄만 들어 있어요. 지침 줄 바로 아래 빈칸에 코드를 써요.
+- 답안은 각 폴더의 `answer/`에 있어요. 다 짠 뒤에 열어 보세요.
+
+```
+cd mock1_book
+g++ -std=c++17 main.cpp -o main && ./main
+```

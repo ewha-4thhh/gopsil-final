@@ -1,0 +1,3 @@
+viking 7 30000
+express 12 45000
+carousel 1 8000
